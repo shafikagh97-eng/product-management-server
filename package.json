@@ -1,0 +1,21 @@
+{
+  "name": "task6",
+  "version": "1.0.0",
+  "description": "product managment server",
+  "license": "ISC",
+  "author": "shafiqa ghosn",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "morgan": "^1.10.1"
+  }
+}
